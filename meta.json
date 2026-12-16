@@ -1,0 +1,24 @@
+{
+ "app": "Bark for Professionals",
+ "domain": "bark.com",
+ "url": "https://eddieatadapty.github.io/bark-flow-rebuild/",
+ "scope": "flow",
+ "flows": [
+  {"channel": "Meta", "ad": "Limo requests near you every week", "headline": "Limo requests near you every week", "paywall_opens_on": "the Get Hired Guarantee above the three credit packs", "note": "asks how far they travel, then shows an example wedding booking before any price"},
+  {"channel": "Meta", "ad": "Run a DJ business? Get new DJ clients on Bark.", "headline": "DJ requests are posted on Bark every day.", "paywall_opens_on": "the three packs by price per credit, the 80 pack marked Best value", "note": "asks which events they play, then shows matching requests tagged “Date set”"},
+  {"channel": "Meta", "ad": "Get new cleaning clients near you", "headline": "Get new cleaning clients near you", "paywall_opens_on": "the request they unlock, on top of the packs", "note": "uses their own “What type of cleaning do you offer?” screen, then their example request"}
+ ],
+ "today": {"text": "each of these ads links to the web sign-up at signup.bark.com; every app install meets one first launch", "source": "audit_frames"},
+ "prices": {"20_credits": "£61.90", "40_credits": "£112.99", "80_credits": "£204.99", "trial": "none", "source": "UK App Store listing, In-App Purchases"},
+ "asks": [],
+ "paywall": {"headline": "Contact Sarah, and the next ones", "uses_answers": true},
+ "rebuild": "a matching example request before any credit pack, then the packs with their price per credit and the Get Hired Guarantee by the button",
+ "ideas": [
+  {"n": 1, "title": "Show a matching request before any purchase", "screen": "First request", "outcome": "purchases +10–20%"},
+  {"n": 2, "title": "Ask one question, then use the answer", "screen": "One question", "outcome": "purchases +5–10%"},
+  {"n": 3, "title": "Put the Get Hired Guarantee by the buy button", "screen": "Credits", "outcome": "purchases +3–8%"},
+  {"n": 4, "title": "Show what each credit costs", "screen": "Credits", "outcome": "ARPU +5–10%"},
+  {"n": 5, "title": "Offer the smallest pack when they close", "screen": "On close", "outcome": "purchases +3–8%"}
+ ],
+ "outcome": {"purchases": "+10–20%", "arpu": "+5–10%"}
+}
